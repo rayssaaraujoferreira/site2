@@ -1,0 +1,102 @@
+/* Design System: Royal Purple Modern Edition - Compact Images
+   Foco: Legibilidade, Modernidade e Controle Visual de Imagens
+*/
+
+:root {
+    --primary: #6d28d9;
+    --primary-light: #8b5cf6;
+    --primary-dark: #4c1d95;
+    --accent: #d8b4fe;
+    --bg-page: #f5f3ff;
+    --surface: #ffffff;
+    --text-main: #1e1b4b;
+    --text-muted: #6b7280;
+    --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+
+    /* Tokens de Design */
+    --radius-md: 12px;
+    --shadow: 0 4px 6px -1px rgba(109, 40, 217, 0.1);
+    --transition: all 0.3s ease;
+    --container-width: 900px; /* Reduzi um pouco a largura para melhor leitura */
+}
+
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background-color: var(--bg-page);
+    font-family: var(--font-family);
+    color: var(--text-main);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Container Principal */
+#principal {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    background: var(--surface);
+    padding: 40px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+}
+
+/* Menu de Navegação */
+#menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    padding: 15px;
+    margin-bottom: 30px;
+    background: #ede9fe;
+    border-radius: var(--radius-md);
+}
+
+#menu a {
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: var(--surface);
+    transition: var(--transition);
+    font-size: 0.9rem;
+}
+
+#menu a:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Controle de Imagens (Ajuste solicitado) */
+img {
+    display: block;
+    max-width: 400px; /* Limita a largura máxima */
+    width: 100%;      /* Garante que seja responsiva em telas pequenas */
+    height: auto;
+    border-radius: var(--radius-md);
+    margin: 25px auto; /* Centraliza a imagem com espaçamento vertical */
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    border: 2px solid #f3e8ff; /* Borda fina lilás */
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 15px -3px rgba(109, 40, 217, 0.2);
+}
+
+/* Títulos */
+h1 {
+    font-size: 2rem;
+    color: var(--primary-dark);
+    margin: 30px 0 15px;
+    border-left: 5px solid var(--primary);
+    padding-left: 15px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: var(--primary);
